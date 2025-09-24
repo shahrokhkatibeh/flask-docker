@@ -1,0 +1,12 @@
+1. Command to build the Docker image:
+docker build -t shahrokh/flask-assignment:1.0 .
+
+2. Command to run the Docker container:
+docker run -d --name flask-assignment -p 5001:5000 shahrokh/flask-assignment:1.0
+
+3. Output of the test request (curl):
+{"message": "Hello from your Dockerized Flask App!"}
+
+4. Explanation of the -p flag:
+The -p flag maps the internal container port (5000) to the specified host port (5001), allowing access to the Flask app via localhost:5001 on the host machine.
+
